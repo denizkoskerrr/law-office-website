@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>İletişim - Av. Ali Köşker</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/png" href="tabpic.png">
+<style>
+    .contact-container {
+        max-width: 600px;
+        margin: 60px auto;
+        padding: 40px;
+        background: #fff;
+        border-radius: 12px;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+    .contact-container h1 {
+        color: #002d18;
+        margin-bottom: 30px;
+        text-align: center;
+    }
+    .form-group {
+        margin-bottom: 20px;
+    }
+    .form-group label {
+        display: block;
+        margin-bottom: 8px;
+        color: #333;
+        font-weight: 600;
+    }
+    .form-group input,
+    .form-group textarea {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #ddd;
+        border-radius: 6px;
+        font-family: 'Segoe UI', sans-serif;
+        font-size: 14px;
+        box-sizing: border-box;
+    }
+    .form-group textarea {
+        resize: vertical;
+        min-height: 150px;
+    }
+    .form-group input:focus,
+    .form-group textarea:focus {
+        outline: none;
+        border-color: #002d18;
+        box-shadow: 0 0 5px rgba(0,45,24,0.3);
+    }
+    .submit-btn {
+        background: #002d18;
+        color: white;
+        padding: 14px 30px;
+        border: none;
+        border-radius: 6px;
+        font-size: 16px;
+        font-weight: 600;
+        cursor: pointer;
+        width: 100%;
+        transition: background 0.3s;
+    }
+    .submit-btn:hover {
+        background: #014421;
+    }
+    .back-link {
+        display: inline-block;
+        margin-top: 20px;
+        color: #002d18;
+        text-decoration: none;
+        font-weight: 600;
+    }
+    .back-link:hover {
+        text-decoration: underline;
+    }
+</style>
+</head>
+<body>
+
+<header>
+	<a href="index.html" class="logo-link"><div class="logo"><img src="photo.png" alt="Avukat Ali Köşker" class="logo-img"> Avukat Ali Köşker</div></a>
+	<button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+	<nav id="nav-menu">
+		<a href="index.html">Anasayfa</a>
+		<div class="dropdown">
+			<a href="hizmetler.html" class="dropdown-btn">Faaliyet Alanlarımız</a>
+			<div class="dropdown-content">
+				<a href="hizmetler.html#aile-hukuku">Aile Hukuku</a>
+				<a href="hizmetler.html#is-hukuku">İş Hukuku</a>
+				<a href="hizmetler.html#miras-hukuku">Miras Hukuku</a>
+				<a href="hizmetler.html#idare-vergi-hukuku">İdare ve Vergi Hukuku</a>
+				<a href="hizmetler.html#gayrimenkul-insaat-hukuku">Gayrimenkul ve İnşaat Hukuku</a>
+				<a href="hizmetler.html#sirketler-hukuku">Şirketler Hukuku</a>
+				<a href="hizmetler.html#icra-iflas-hukuku">İcra ve İflas Hukuku</a>
+				<a href="hizmetler.html#ceza-hukuku">Ceza Hukuku</a>
+			</div>
+		</div>
+		<a href="index.html#yorumlar">Yorumlar</a>
+		<a href="index.html#sss">S.S.S.</a>
+		<a href="contact.html">İletişim</a>
+	</nav>
+</header>
+
+<div class="contact-container">
+    <h1>İletişime Geçin</h1>
+    <form action="https://formspree.io/f/xdalpllz" method="POST">
+        <div class="form-group">
+            <label for="name">Adınız Soyadınız *</label>
+            <input type="text" id="name" name="name" required>
+        </div>
+        
+        <div class="form-group">
+            <label for="email">E-posta Adresi *</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+        
+        <div class="form-group">
+            <label for="phone">Telefon Numarası</label>
+            <input type="tel" id="phone" name="phone">
+        </div>
+        
+        <div class="form-group">
+            <label for="subject">Konu *</label>
+            <input type="text" id="subject" name="subject" required>
+        </div>
+        
+        <div class="form-group">
+            <label for="message">Mesajınız *</label>
+            <textarea id="message" name="message" required></textarea>
+        </div>
+        
+        <button type="submit" class="submit-btn">Mesajı Gönder</button>
+    </form>
+    
+    <a href="javascript:window.close();" class="back-link">← Geri Dön</a>
+</div>
+
+<section class="section" id="iletisim">
+	<h2>İletişime Geç</h2>
+	<p><strong>Adres:</strong> Pancarlı Mah. 58131 Nolu Sk. Mumbuçoğlu Apt. No:36/1 Şehitkamil / GAZİANTEP</p>
+	<div style="margin: 24px 0; border-radius: 10px; overflow: hidden; max-width: 100%;">
+		<iframe
+			src="https://www.google.com/maps?q=Pancarlı%20Mah.%2058131%20Nolu%20Sk.%20Mumbuçoğlu%20Apt.%20No:36/1%20Şehitkamil%20GAZIANTEP&output=embed"
+			width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+	</div>
+	<p><strong>Telefon:</strong> <a href="tel:05395047064">0539 504 7064</a></p>
+	<p><strong>E-posta:</strong> <a href="mailto:av.alikosker@hotmail.com">av.alikosker@hotmail.com</a></p>
+</section>
+
+<footer>
+	<footer class="main-footer">
+
+    <div class="footer-container">
+
+        <!-- Kolon 1 -->
+        <div class="footer-col">
+            <h3>Av. Ali Köşker</h3>
+            <p>
+                Hukuki süreçlerinizde güvenilir ve profesyonel danışmanlık hizmeti.
+                Şeffaf, çözüm odaklı ve müvekkil memnuniyeti esaslı yaklaşım.
+            </p>
+        </div>
+
+        <!-- Kolon 2 -->
+        <div class="footer-col">
+            <h4>Yararlı Linkler</h4>
+            <ul>
+                <li><a href="https://www.barobirlik.org.tr" target="_blank">Türkiye Barolar Birliği</a></li>
+                <li><a href="https://www.gaziantepbarosu.org.tr" target="_blank">Gaziantep Barosu</a></li>
+                <li><a href="https://www.uyap.gov.tr" target="_blank">UYAP</a></li>
+                <li><a href="https://www.adalet.gov.tr" target="_blank">Adalet Bakanlığı</a></li>
+                <li><a href="https://www.resmigazete.gov.tr" target="_blank">Resmî Gazete</a></li>
+            </ul>
+        </div>
+
+        <!-- Kolon 3 -->
+        <div class="footer-col">
+            <h4>İletişim</h4>
+            <p>📍 Pancarlı Mah. 58131 Nolu Sk. Mumbuçoğlu Apt. No:36/1 Şehitkamil / GAZİANTEP</p>
+            <p>📞 0 (539) 504 7064</p>
+            <p>✉️ av.alikosker@hotmail.com</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 Av. Ali Köşker - Tüm Hakları Saklıdır.
+    </div>
+</footer>
+
+<script>
+// Hamburger menu and Dropdown menu functionality
+document.addEventListener('DOMContentLoaded', function() {
+    const hamburger = document.getElementById('hamburger');
+    const navMenu = document.getElementById('nav-menu');
+    const dropdowns = document.querySelectorAll('.dropdown');
+    
+    // Hamburger menu toggle
+    hamburger.addEventListener('click', function(e) {
+        e.preventDefault();
+        hamburger.classList.toggle('active');
+        navMenu.classList.toggle('active');
+    });
+    
+    // Close nav when a link is clicked
+    const navLinks = document.querySelectorAll('nav a:not(.dropdown-btn)');
+    navLinks.forEach(link => {
+        link.addEventListener('click', function() {
+            hamburger.classList.remove('active');
+            navMenu.classList.remove('active');
+        });
+    });
+    
+    // Dropdown functionality - different behavior for mobile and desktop
+    dropdowns.forEach(dropdown => {
+        const button = dropdown.querySelector('.dropdown-btn');
+        
+        button.addEventListener('click', function(e) {
+            // On mobile (hamburger visible), toggle dropdown on click
+            // On desktop, prevent default but don't toggle (hover handles it)
+            const isMobile = window.matchMedia('(max-width: 768px)').matches;
+            
+            if (isMobile) {
+                e.preventDefault();
+                dropdown.classList.toggle('active');
+            }
+        });
+    });
+    
+    // Close dropdown when clicking outside
+    document.addEventListener('click', function(e) {
+        dropdowns.forEach(dropdown => {
+            if (!dropdown.contains(e.target)) {
+                dropdown.classList.remove('active');
+            }
+        });
+    });
+    
+    // Close dropdown when a link is clicked
+    const dropdownLinks = document.querySelectorAll('.dropdown-content a');
+    dropdownLinks.forEach(link => {
+        link.addEventListener('click', function() {
+            document.querySelectorAll('.dropdown').forEach(d => {
+                d.classList.remove('active');
+            });
+            // Close hamburger on mobile
+            hamburger.classList.remove('active');
+            navMenu.classList.remove('active');
+        });
+    });
+});
+</script>
+
+</body>
+</html>
